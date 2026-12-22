@@ -1,0 +1,6 @@
+{
+  "summary":  "Complete architectural and product implementation plan for GramaKural, a bilingual Tamil/English village civic complaint management platform (NECPS26252) with five role-specific dashboards, Cloud SQL PostgreSQL persistence, controlled complaint lifecycle, automatic SLA escalation, Gemini AI triage, Leaflet OpenStreetMap mapping, Recharts analytics, Excel/PDF exports, voice input, and offline-ready PWA support.",
+  "updatedAt":  "2026-12-22T04:35:52.099809493Z",
+  "requestFeedback":  true,
+  "userFacing":  true
+}

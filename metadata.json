@@ -1,0 +1,6 @@
+{
+  "name": "GramaKural",
+  "description": "Bilingual Tamil and English village civic complaint management platform (NECPS26252) connecting citizens, Panchayat officials, field workers, and district officers.",
+  "requestFramePermissions": ["geolocation", "microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

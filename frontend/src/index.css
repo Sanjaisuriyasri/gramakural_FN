@@ -1,0 +1,51 @@
+@import "tailwindcss";
+@import "leaflet/dist/leaflet.css";
+
+@theme {
+  --color-civic-green: #145A3E;
+  --color-civic-green-dark: #0E412D;
+  --color-civic-green-soft: #E6F0EC;
+  --color-civic-teal: #0E7478;
+  --color-civic-teal-soft: #E6F2F3;
+  --color-civic-canvas: #F4F7F5;
+  --color-civic-surface: #FFFFFF;
+  --color-civic-border: #DCE5E0;
+  --color-civic-ink: #12231E;
+  --color-civic-muted: #4A6058;
+  --font-display: "Plus Jakarta Sans", "Noto Sans Tamil", system-ui, sans-serif;
+  --font-sans: "Public Sans", "Noto Sans Tamil", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--color-civic-canvas);
+    color: var(--color-civic-ink);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  button, a, select, input, textarea {
+    outline-color: var(--color-civic-teal);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Smooth safe-area bottom padding for mobile PWA */
+.pb-safe {
+  padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
+}
+
+/* Leaflet z-index containment inside app chrome */
+.leaflet-container {
+  z-index: 1;
+  font-family: var(--font-sans);
+}
